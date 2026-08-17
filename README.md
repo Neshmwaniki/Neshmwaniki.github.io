@@ -1,14 +1,12 @@
-# Neshmwaniki.github.io
-## Hi, I'm Denis Mwaniki 👋
+# Denis Mwaniki — Portfolio
 
-### 🌟 Projects
-- [Customers-Name-Gender-Classification](https://github.com/Neshmwaniki/Customers-Name-Gender-Classification/blob/main/Gender%20Identification-%20Name%20based.ipynb): Name Gender Classification.
-- [FPL Team Analysis](https://github.com/Neshmwaniki/FPL-Team-Analysis/blob/main/Fantasy%20Premier%20League%20Analysis.ipynb): Analysis of last season's (2024-2025) team performance to highlight costly decisions in raking up best possible points.
+Source for [neshmwaniki.github.io](https://neshmwaniki.github.io), rebuilt as a single-page
+site: plain HTML, CSS and a few lines of JS, no build step and no dependencies.
 
-### 🛠️ Skills
-- Python, R, SQL
-- Data Analysis, Machine Learning
+Live sections: background across GeoPoll, Dalberg Research, KOKO Networks and Jacaranda
+Health; a flagship automated Garmin weekly-report pipeline; selected data & research
+projects (business analytics, survey/M&E work, applied statistics, ML/NLP); and Truescore,
+a candidate-vetting product I'm building alongside client work.
 
-
-### Contact
-Reach me at [d.munene.mwaniki@gmail.com](mailto:d.munene.mwaniki@gmail.com).
+Reach me at [d.munene.mwaniki@gmail.com](mailto:d.munene.mwaniki@gmail.com) or on
+[LinkedIn](https://www.linkedin.com/in/munenemwaniki/).
